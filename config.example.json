@@ -1,0 +1,35 @@
+{
+  "db": "/var/lib/plexcapa/indice.db",
+  "remote": "dropbox:",
+  "rclone_mount": "/Volumes/dropbox-rclone",
+  "mountpoint": "/Volumes/dropbox",
+  "stable_roots": [
+    "Peliculas",
+    "Series"
+  ],
+  "passthrough_roots": [
+    "Otros"
+  ],
+  "rclone_rc": "",
+  "rclone_bin": "rclone",
+  "rclone_config": "/root/.config/rclone/rclone.conf",
+  "rclone_env": [
+    "GODEBUG=http2client=0"
+  ],
+  "rclone_extra_args": [
+    "--disable",
+    "ListR"
+  ],
+  "use_hash": true,
+  "max_remove_pct": 5,
+  "reload_seconds": 30,
+  "cache_seconds": 60,
+  "scan_opens_por_min": 6,
+  "scan_burst": 3,
+  "freno_hora_desde": 0,
+  "freno_hora_hasta": 8,
+  "freno_no_frenar_hasta": 2,
+  "freno_modo": "nocturno",
+  "backup_dir": "/var/lib/plexcapa/respaldos",
+  "backup_keep": 7
+}
