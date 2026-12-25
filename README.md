@@ -52,6 +52,23 @@ plexcapa restaurar [N] [-y]                            # lista o restaura una co
 plexcapa version                                       # versión instalada
 ```
 
+## Guía rápida de comandos
+
+| Comando | Para qué sirve |
+|---|---|
+| `plexcapa index` | Lee el remoto con rclone y actualiza el índice de ficheros. `-loop` lo repite en pasadas. |
+| `plexcapa mount` | Monta la capa de rutas estables en el punto de montaje que ve Plex. |
+| `plexcapa verify` | Compara una muestra del índice con el montaje de rclone para detectar diferencias. |
+| `plexcapa stats` | Muestra cuántos ficheros hay indexados, por carpeta raíz. |
+| `plexcapa ver` | Muestra en directo las peticiones que llegan a la capa. Ctrl+C para salir. |
+| `plexcapa rotacion` | Comprueba el índice después de una rotación de ficheros. |
+| `plexcapa frenos` | Muestra el estado del freno del escáner de Plex. `-json` lo da en formato JSON. |
+| `plexcapa respaldo` | Hace la copia diaria del índice. `-ahora` la hace sin esperar al día ni al estado. |
+| `plexcapa restaurar` | Sin argumentos, lista las copias. Con `N`, vuelve a la copia de hace N días; `-y` confirma. |
+| `plexcapa version` | Muestra la versión instalada. |
+| `plexcapa-actualizar` | Comprueba y descarga la última versión (`-y` para instalarla). |
+| `plexcapa-publicar` | Publica una versión nueva en GitHub. Solo para el administrador. |
+
 Cada comando tiene su ayuda con `plexcapa --help`.
 
 ## Versiones
