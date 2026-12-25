@@ -1,6 +1,6 @@
 # PlexCapa
 
-**PlexCapa** es una capa de rutas estables para Plex sobre rclone y 1fichier (o cualquier remoto de rclone). Plex ve una biblioteca normal; por debajo, PlexCapa mantiene un índice de los ficheros, conserva las fechas que Plex necesita y limita el escáner para que una actualización de biblioteca no sature los enlaces de descarga.
+**PlexCapa** es una capa de rutas estables para Plex sobre rclone y montajes remotos. Plex ve una biblioteca normal; por debajo, PlexCapa mantiene un índice de los ficheros, conserva las fechas que Plex necesita y limita el escáner para que una actualización de biblioteca no sature los enlaces de descarga.
 
 ## Qué hace
 
